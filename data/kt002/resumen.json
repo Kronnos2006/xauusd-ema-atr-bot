@@ -1,41 +1,41 @@
 {
   "variant": "KT-002",
-  "updated_utc": "2026-11-29T14:07:01.483075+00:00",
-  "pronosticos": 933,
-  "vencidos": 929,
+  "updated_utc": "2026-11-29T15:07:01.600278+00:00",
+  "pronosticos": 934,
+  "vencidos": 930,
   "profitability_evaluated": false,
   "todos_solapados": {
-    "n_vencidos": 929,
+    "n_vencidos": 930,
     "siempre_sube": {
-      "n": 929,
-      "aciertos": 404,
-      "tasa": 0.4349,
+      "n": 930,
+      "aciertos": 405,
+      "tasa": 0.4355,
       "ic95": [
-        0.4033,
-        0.467
+        0.4039,
+        0.4676
       ]
     },
     "kronos": {
-      "n": 929,
+      "n": 930,
       "aciertos": 446,
-      "tasa": 0.4801,
+      "tasa": 0.4796,
       "ic95": [
-        0.4481,
-        0.5122
+        0.4476,
+        0.5117
       ],
       "mcnemar_vs_sube": {
         "solo_modelo": 167,
-        "solo_sube": 125,
-        "p": 0.0163
+        "solo_sube": 126,
+        "p": 0.0193
       }
     },
     "timesfm": {
-      "n": 929,
-      "aciertos": 454,
-      "tasa": 0.4887,
+      "n": 930,
+      "aciertos": 455,
+      "tasa": 0.4892,
       "ic95": [
-        0.4567,
-        0.5208
+        0.4572,
+        0.5214
       ],
       "mcnemar_vs_sube": {
         "solo_modelo": 175,
@@ -44,12 +44,12 @@
       }
     },
     "kt001": {
-      "n": 929,
-      "aciertos": 437,
-      "tasa": 0.4704,
+      "n": 930,
+      "aciertos": 438,
+      "tasa": 0.471,
       "ic95": [
-        0.4385,
-        0.5026
+        0.4391,
+        0.5031
       ],
       "mcnemar_vs_sube": {
         "solo_modelo": 149,
