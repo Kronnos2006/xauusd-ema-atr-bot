@@ -1,6 +1,6 @@
 # KT-002 — acierto direccional prospectivo (BTCUSDT 1h, 4h)
 
-Actualizado 2026-12-08 20:07 UTC. Pronósticos: 1155, vencidos: 1151.
+Actualizado 2026-12-08 20:08 UTC. Pronósticos: 1155, vencidos: 1151.
 
 Descriptivo. No mide rentabilidad ni costos. Interpretar solo **sin solape**.
 Horas omitidas desde el primer pronóstico: 28.
