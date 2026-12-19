@@ -53,33 +53,33 @@ Dueño: Kronnos (Kronnos2006). Hora local: Costa Rica (UTC−6).
 
 ## Estado automático
 <!-- AUTO:INICIO (lo escribe tools/generar_estado.py; no editar a mano) -->
-_Generado 2026-12-18 17:44 UTC · 0 llamadas a IA_
+_Generado 2026-12-19 17:10 UTC · 0 llamadas a IA_
 
 ### KT-002 (BTC, dirección a 4 h, prospectivo)
-- Pronósticos: 1392 · vencidos: 1388 · horas omitidas: 28 · actualizado: 2026-12-18T17:07 UTC
-- Último registro: 2026-12-18T17:07 UTC (hace 0.6 h)
-- **Sin solape (lo que cuenta), n = 347:**
-  - Siempre sube (referencia): 155/347 = 44.7 %
-  - Kronos: 161/347 = 46.4 % (IC95 41.2 %–51.7 %; p vs sube = 0.6338)
-  - TimesFM: 161/347 = 46.4 % (IC95 41.2 %–51.7 %; p vs sube = 0.6483)
-  - KT-001 50/50: 157/347 = 45.2 % (IC95 40.1 %–50.5 %; p vs sube = 0.9212)
+- Pronósticos: 1416 · vencidos: 1412 · horas omitidas: 28 · actualizado: 2026-12-19T17:07 UTC
+- Último registro: 2026-12-19T17:07 UTC (hace 0.1 h)
+- **Sin solape (lo que cuenta), n = 353:**
+  - Siempre sube (referencia): 160/353 = 45.3 %
+  - Kronos: 162/353 = 45.9 % (IC95 40.8 %–51.1 %; p vs sube = 0.9261)
+  - TimesFM: 165/353 = 46.7 % (IC95 41.6 %–51.9 %; p vs sube = 0.7163)
+  - KT-001 50/50: 158/353 = 44.8 % (IC95 39.7 %–50.0 %; p vs sube = 0.9234)
 - Veredicto automático: ningún modelo supera a «siempre sube». Sin ventaja demostrada.
 
 ### GitHub Actions y PR
-- kt002.yml: 5/8 verdes en las últimas 10 · última success 2026-12-18T11:08
-- guardia.yml: 10/10 verdes en las últimas 10 · última success 2026-12-18T17:07
-- informe-gerencia-sin-ia.yml: 10/10 verdes en las últimas 10 · última success 2026-12-17T17:59
+- kt002.yml: 5/8 verdes en las últimas 10 · última cancelled 2026-12-19T11:07
+- guardia.yml: 10/10 verdes en las últimas 10 · última success 2026-12-19T17:07
+- informe-gerencia-sin-ia.yml: 10/10 verdes en las últimas 10 · última success 2026-12-18T17:47
 - kronnos-ensemble.yml: 2/2 verdes en las últimas 10 · última success 2026-10-30T00:39
 - PR abiertos: #121 (borrador) Kronnos: revisor determinista para PR del bot, #118 MT5: permitir el envío de órdenes solo en cuentas demo, #107 (borrador) FreqAI: cuenta las filas ajustadas y prueba el informe con d, #105 (borrador) ATLAS: recupera rutas Unicode en el inventario diagnóstico, #104 Documentación integral del trabajo y avance oficial: 31,25 %, #98 Propuesta FreqAI BTC: Fase 0 descriptiva, protocolo y costos, #42 (borrador) ATLAS: barreras estadísticas DSR, ≥30 operaciones y sello re
 - Avisos «guardia» abiertos: 0
 
 ### Últimos cambios no rutinarios
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
-- 2026-12-18 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
+- 2026-12-19 · guardia-bot · Mercado: datos conciliados (guardia)
 <!-- AUTO:FIN -->
