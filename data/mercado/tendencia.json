@@ -1,24 +1,24 @@
 {
- "generado_utc": "2026-12-20T10:07:54.740457+00:00",
+ "generado_utc": "2026-12-21T06:08:03.747124+00:00",
  "fuente": "Binance BTCUSDT spot (data-api.binance.vision), solo velas cerradas",
  "reglas": "ALCISTA: cierre>MA200 y MA50>MA200 y MA50 sube vs hace 10; BAJISTA: lo opuesto; LATERAL: otro caso (analista-tendencia.md)",
  "regimen_diario": "BAJISTA",
  "diario": {
-  "cierre": 47076.66,
-  "ma50": 60294.73,
-  "ma200": 68956.2,
-  "ma50_hace_10": 67187.72,
-  "ultima_vela": "2026-12-19T00:00:00+00:00",
-  "ret_7d": -0.0115,
-  "ret_30d": -0.2405,
-  "vol_30d_anual": 0.8335
+  "cierre": 46442.97,
+  "ma50": 59671.95,
+  "ma200": 68867.7,
+  "ma50_hace_10": 66444.26,
+  "ultima_vela": "2026-12-20T00:00:00+00:00",
+  "ret_7d": -0.0243,
+  "ret_30d": -0.2122,
+  "vol_30d_anual": 0.8207
  },
  "regimen_4h": "BAJISTA",
  "h4": {
-  "cierre": 46556.09,
-  "ma50": 46153.44,
-  "ma200": 53674.99,
-  "ma50_hace_10": 46210.83,
-  "ultima_vela": "2026-12-20T04:00:00+00:00"
+  "cierre": 45580.63,
+  "ma50": 46018.99,
+  "ma200": 53220.61,
+  "ma50_hace_10": 46138.68,
+  "ultima_vela": "2026-12-21T00:00:00+00:00"
  }
 }
