@@ -1,6 +1,6 @@
 # KT-002 — acierto direccional prospectivo (BTCUSDT 1h, 4h)
 
-Actualizado 2026-12-28 09:07 UTC. Pronósticos: 1624, vencidos: 1620.
+Actualizado 2026-12-28 10:07 UTC. Pronósticos: 1625, vencidos: 1621.
 
 Descriptivo. No mide rentabilidad ni costos. Interpretar solo **sin solape**.
 Horas omitidas desde el primer pronóstico: 28.
@@ -15,8 +15,8 @@ Horas omitidas desde el primer pronóstico: 28.
 
 ## Todos (ventanas solapadas, no independientes)
 
-- Kronos: 773/1620 = 47.7 % (IC95 45.3–50.1)
-- TimesFM: 775/1620 = 47.8 % (IC95 45.4–50.3)
-- KT-001 50/50: 758/1620 = 46.8 % (IC95 44.4–49.2)
-- Referencia «siempre sube»: 738/1620 = 45.6 % (IC95 43.1–48.0)
-- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.1765, TimesFM 0.1386, KT-001 0.4357
+- Kronos: 774/1621 = 47.8 % (IC95 45.3–50.2)
+- TimesFM: 776/1621 = 47.9 % (IC95 45.5–50.3)
+- KT-001 50/50: 759/1621 = 46.8 % (IC95 44.4–49.3)
+- Referencia «siempre sube»: 738/1621 = 45.5 % (IC95 43.1–48.0)
+- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.1645, TimesFM 0.1283, KT-001 0.4123
