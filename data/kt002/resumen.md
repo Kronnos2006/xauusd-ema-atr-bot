@@ -1,22 +1,22 @@
 # KT-002 — acierto direccional prospectivo (BTCUSDT 1h, 4h)
 
-Actualizado 2026-12-29 20:07 UTC. Pronósticos: 1659, vencidos: 1655.
+Actualizado 2026-12-29 21:07 UTC. Pronósticos: 1660, vencidos: 1656.
 
 Descriptivo. No mide rentabilidad ni costos. Interpretar solo **sin solape**.
 Horas omitidas desde el primer pronóstico: 28.
 
 ## Sin solape (base cada 4 h)
 
-- Kronos: 195/413 = 47.2 % (IC95 42.4–52.0)
-- TimesFM: 186/413 = 45.0 % (IC95 40.3–49.9)
-- KT-001 50/50: 185/413 = 44.8 % (IC95 40.1–49.6)
-- Referencia «siempre sube»: 191/413 = 46.2 % (IC95 41.5–51.1)
-- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.8126, TimesFM 0.7497, KT-001 0.6832
+- Kronos: 196/414 = 47.3 % (IC95 42.6–52.1)
+- TimesFM: 187/414 = 45.2 % (IC95 40.4–50.0)
+- KT-001 50/50: 186/414 = 44.9 % (IC95 40.2–49.7)
+- Referencia «siempre sube»: 191/414 = 46.1 % (IC95 41.4–50.9)
+- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.7527, TimesFM 0.8115, KT-001 0.7449
 
 ## Todos (ventanas solapadas, no independientes)
 
-- Kronos: 794/1655 = 48.0 % (IC95 45.6–50.4)
-- TimesFM: 785/1655 = 47.4 % (IC95 45.0–49.8)
-- KT-001 50/50: 776/1655 = 46.9 % (IC95 44.5–49.3)
-- Referencia «siempre sube»: 757/1655 = 45.7 % (IC95 43.4–48.1)
-- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.1595, TimesFM 0.2759, KT-001 0.4687
+- Kronos: 795/1656 = 48.0 % (IC95 45.6–50.4)
+- TimesFM: 786/1656 = 47.5 % (IC95 45.1–49.9)
+- KT-001 50/50: 777/1656 = 46.9 % (IC95 44.5–49.3)
+- Referencia «siempre sube»: 757/1656 = 45.7 % (IC95 43.3–48.1)
+- Prueba pareada vs «siempre sube» (McNemar exacto, p): Kronos 0.1485, TimesFM 0.2589, KT-001 0.4447
